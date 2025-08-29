@@ -1,0 +1,79 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    text-decoration: none;
+}
+
+body {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+
+
+
+}
+
+.recipe-card {
+
+    width: 350px;
+    height: 350px;
+    background-color: #ffff;
+    /* Largura fixa para o nosso card */
+    display: flex;
+
+
+
+    border-radius: 15px;
+    /* Cantos mais arrendondados para um visual suave */
+
+    box-shadow: 0 8px, 16px rgba(0, 0, 0, 1);
+    border: 2px solid #000000;
+
+    /* A MÁGICA PARA CANTOS ARREDONDADOS NA IMAGEM:
+    Esta propriedade "corta" qualquer conteúdo filho (como a nossa imagem)
+    que tente "vazar" para fora dos cantos arrendondados do card */
+
+    overflow: hidden;
+
+
+}
+
+.imagem-salada {
+    width: 100%;
+
+
+}
+
+.recipe-content {
+    margin-left: 20px;
+
+
+    & .recipe-title {
+
+        font-size: 24px;
+
+    }
+
+    & .recipe-desc {
+        font-size: 1rem;
+        color: #666;
+        font-size: 15px;
+        margin-right: 400px;
+
+    }
+
+}
+
+.churrasco {
+    width: 350px;
+    height: 350px;
+    display: flex;
+    border-radius: 15px;
+    box-shadow: 0 8px, 16px rgba(0, 0, 0, 1);
+    border: 2px solid #000000;
+    overflow: hidden;
+   
+   
+}
